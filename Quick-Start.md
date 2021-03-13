@@ -1,1 +1,1 @@
-Until Vulfix has support for Command Buffers, Shaders, and Swap Chains the quick start will be empty.
+Until Vulfix has support for Command Buffers, Shaders, and Swap Chains the quick start will be empty. The Sandbox in the repo has a main that gets updated with Vulfix code with comments as it gets worked on.
