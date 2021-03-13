@@ -55,4 +55,4 @@ Return: void <br>
 <br>
 Params: Vulfix_Instance* || the instance you wish to destroy <br>
 <br>
-Function: Destroys the Vulkan instance. It will also free the instance pointer, Null_Vulkan_Handle the internal instance handle, and NULL the deallocator.
+Function: Destroys the Vulkan instance. It will also free the instance and deallocator pointer while Null_Vulkan_Handling the internal instance handle.
