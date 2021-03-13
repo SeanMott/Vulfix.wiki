@@ -1,0 +1,1 @@
+Until Vulfix has support for Command Buffers, Shaders, and Swap Chains the quick start will be empty.
